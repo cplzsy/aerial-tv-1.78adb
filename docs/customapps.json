@@ -1,0 +1,68 @@
+{
+  "apps": [
+    {
+      "id": "73f7416c",
+      "repo": "OOIUa/hongguo-android",
+      "title": "红果独立版",
+      "category": "video",
+      "match": "",
+      "multi": false
+    },
+    {
+      "id": "0cd5e8d3",
+      "repo": "xycvip/HongGuoTV",
+      "title": "红果测试版",
+      "category": "video",
+      "match": "",
+      "multi": false
+    },
+    {
+      "id": "c36f24ed",
+      "repo": "TT-csk/childhood-arcade",
+      "title": "童年游戏厅",
+      "category": "tool",
+      "match": "",
+      "multi": false
+    },
+    {
+      "id": "12246488",
+      "repo": "qvshuo/TigerTV",
+      "title": "小老虎爱看剧",
+      "category": "video",
+      "match": "",
+      "multi": false
+    },
+    {
+      "id": "0a1eb580",
+      "repo": "blackkcold/CinemaTV",
+      "title": "CinemaTV",
+      "category": "video",
+      "match": "",
+      "multi": false
+    },
+    {
+      "id": "1594ad7d",
+      "repo": "kaosZL/ZL_Musicos",
+      "title": "ZL-Music",
+      "category": "music",
+      "match": "",
+      "multi": false
+    },
+    {
+      "id": "310b7c5c",
+      "repo": "N3urda/hongguoTV",
+      "title": "hongguoTV",
+      "category": "video",
+      "match": "",
+      "multi": false
+    },
+    {
+      "id": "6407a518",
+      "repo": "platformlhy/xiaocao",
+      "title": "小草助手",
+      "category": "tool",
+      "match": "",
+      "multi": false
+    }
+  ]
+}
