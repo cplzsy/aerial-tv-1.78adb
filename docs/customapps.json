@@ -71,6 +71,14 @@
       "category": "video",
       "match": "",
       "multi": false
+    },
+    {
+      "id": "32043525",
+      "repo": "polaris7765/ChuanHaiTV",
+      "title": "川海影视TV",
+      "category": "video",
+      "match": "",
+      "multi": false
     }
   ]
 }
