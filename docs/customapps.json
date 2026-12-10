@@ -64,5 +64,13 @@
       "match": "",
       "multi": false
     }
+    {
+      "id": "53071525",
+      "repo": "81199000/GuoDuo-TV",
+      "title": "果多TV",
+      "category": "video",
+      "match": "",
+      "multi": false
+    }
   ]
 }
