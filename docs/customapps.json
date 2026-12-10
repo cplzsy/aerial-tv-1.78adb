@@ -71,6 +71,14 @@
       "category": "video",
       "match": "",
       "multi": false
+    },
+    {
+      "id": "53043525",
+      "repo": "81199000/YinDuo",
+      "title": "音多 YinDuo",
+      "category": "music",
+      "match": "",
+      "multi": false
     }
   ]
 }
