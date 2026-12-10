@@ -71,14 +71,6 @@
       "category": "video",
       "match": "",
       "multi": false
-    },
-    {
-      "id": "54211525",
-      "repo": "Arkbiubiubiu/kaixinguo",
-      "title": "开心果",
-      "category": "video",
-      "match": "tv",
-      "multi": false
     }
   ]
 }
