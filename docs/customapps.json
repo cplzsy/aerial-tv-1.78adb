@@ -95,6 +95,14 @@
       "category": "music",
       "match": "",
       "multi": false
+    },
+    {
+      "id": "51211535",
+      "repo": "chshch1/TV-Store",
+      "title": "软件商店",
+      "category": "tool",
+      "match": "",
+      "multi": false
     }
   ]
 }
