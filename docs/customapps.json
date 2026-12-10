@@ -103,6 +103,14 @@
       "category": "tool",
       "match": "",
       "multi": false
+    },
+    {
+      "id": "a1211535",
+      "repo": "luanmuc/tv-live",
+      "title": "豆包定制TV",
+      "category": "video",
+      "match": "",
+      "multi": false
     }
   ]
 }
