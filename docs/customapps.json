@@ -87,6 +87,14 @@
       "category": "video",
       "match": "",
       "multi": false
+    },
+    {
+      "id": "51211535",
+      "repo": "shellvon/prismaura-tv",
+      "title": "极光音乐",
+      "category": "music",
+      "match": "",
+      "multi": false
     }
   ]
 }
