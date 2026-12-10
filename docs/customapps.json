@@ -71,6 +71,22 @@
       "category": "video",
       "match": "",
       "multi": false
+    },
+    {
+      "id": "54211525",
+      "repo": "benjamin1108/bilibili-tv",
+      "title": "哔哩哔哩 TV",
+      "category": "video",
+      "match": "",
+      "multi": false
+    },
+    {
+      "id": "54211525",
+      "repo": "benjamin1108/bilibili-tv",
+      "title": "哔哩哔哩 TV",
+      "category": "video",
+      "match": "",
+      "multi": false
     }
   ]
 }
