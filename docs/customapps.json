@@ -111,6 +111,14 @@
       "category": "video",
       "match": "",
       "multi": false
+    },
+    {
+      "id": "a2211535",
+      "repo": "XACPPP/yg-vodtvXACPPP/yg-vodtv",
+      "title": "YG影视TV",
+      "category": "video",
+      "match": "",
+      "multi": false
     }
   ]
 }
