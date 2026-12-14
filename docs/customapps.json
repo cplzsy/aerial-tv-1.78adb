@@ -119,6 +119,14 @@
       "category": "video",
       "match": "",
       "multi": false
+    },
+    {
+      "id": "54211515",
+      "repo": "foliageSea/Sakuga",
+      "title": "Sakuga",
+      "category": "video",
+      "match": "",
+      "multi": false
     }
   ]
 }
