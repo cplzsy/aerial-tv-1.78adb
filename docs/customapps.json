@@ -127,6 +127,14 @@
       "category": "video",
       "match": "",
       "multi": false
+    },
+    {
+      "id": "74241515",
+      "repo": "margbug01/MyDouyin",
+      "title": "MyDouyin",
+      "category": "video",
+      "match": "tv",
+      "multi": false
     }
   ]
 }
