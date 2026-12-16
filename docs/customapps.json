@@ -135,6 +135,14 @@
       "category": "video",
       "match": "tv",
       "multi": false
+    },
+    {
+      "id": "74241515",
+      "repo": "CatTV/releases",
+      "title": "CatTV32",
+      "category": "video",
+      "match": "ARM32-v",
+      "multi": false
     }
   ]
 }
