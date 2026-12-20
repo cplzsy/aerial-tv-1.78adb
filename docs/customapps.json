@@ -97,30 +97,6 @@
       "multi": false
     },
     {
-      "id": "61211535",
-      "repo": "chshch1/TV-Store",
-      "title": "软件商店",
-      "category": "tool",
-      "match": "",
-      "multi": false
-    },
-    {
-      "id": "a1211535",
-      "repo": "luanmuc/tv-live",
-      "title": "电视台",
-      "category": "video",
-      "match": "",
-      "multi": false
-    },
-    {
-      "id": "31211535",
-      "repo": "XACPPP/yg-vodtv",
-      "title": "YG影视TV",
-      "category": "video",
-      "match": "",
-      "multi": false
-    },
-    {
       "id": "54211515",
       "repo": "foliageSea/Sakuga",
       "title": "Sakuga",
