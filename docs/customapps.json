@@ -119,6 +119,14 @@
       "category": "video",
       "match": "ARM32",
       "multi": false
+    },
+    {
+      "id": "8a241e15",
+      "repo": "sunmanxu/MovieSMX-TV",
+      "title": "MovieSMX",
+      "category": "video",
+      "match": "",
+      "multi": false
     }
   ]
 }
