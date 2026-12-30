@@ -117,7 +117,8 @@
       "repo": "cx342662/CatTV",
       "title": "CatTV",
       "category": "video",
-      "match": "TV-ARM64",
+      "match": "",
+      "releaseTitle": "电视版",
       "multi": false
     },
     {
