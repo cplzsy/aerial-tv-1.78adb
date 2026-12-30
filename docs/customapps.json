@@ -117,7 +117,7 @@
       "repo": "cx342662/CatTV",
       "title": "CatTV",
       "category": "video",
-      "match": "ARM32",
+      "match": "TV-ARM64",
       "multi": false
     },
     {
