@@ -144,6 +144,14 @@
       "category": "tool",
       "match": "",
       "multi": false
+    },
+    {
+      "id": "5543a518",
+      "repo": "81199000/YinDuo-Android",
+      "title": "音多",
+      "category": "music",
+      "match": "",
+      "multi": false
     }
   ]
 }
