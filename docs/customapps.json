@@ -118,7 +118,7 @@
       "title": "CatTV64",
       "category": "video",
       "match": "TV-ARM64",
-      "multi": true
+      "multi": false
     },
     {
       "id": "8a241e15",
